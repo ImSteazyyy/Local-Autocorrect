@@ -1,0 +1,14 @@
+**/bin/
+**/obj/
+.vs/
+.idea/
+*.user
+*.suo
+*.pfx
+*.key
+*.pem
+.env
+.env.*
+*.log
+backups/
+autocorrect-sync.enc

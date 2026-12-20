@@ -1,0 +1,1076 @@
+{
+  "ui-app-name": [
+    "Autocorrect Locale",
+    "Local Autocorrect",
+    "Local Autocorrect",
+    "Local Autocorrect"
+  ],
+  "ui-minimize": [
+    "Riduci a icona",
+    "Minimize",
+    "Réduire",
+    "Minimizar"
+  ],
+  "ui-close": [
+    "Chiudi",
+    "Close",
+    "Fermer",
+    "Cerrar"
+  ],
+  "ui-settings": [
+    "Impostazioni",
+    "Settings",
+    "Paramètres",
+    "Ajustes"
+  ],
+  "ui-local-engine-on": [
+    "Locale attivo",
+    "Local engine on",
+    "Moteur local actif",
+    "Motor local activo"
+  ],
+  "ui-prediction": [
+    "Predizione",
+    "Prediction",
+    "Prédiction",
+    "Predicción"
+  ],
+  "ui-local-ai": [
+    "IA Locale",
+    "Local AI",
+    "IA locale",
+    "IA local"
+  ],
+  "ui-dictionary": [
+    "Dizionario",
+    "Dictionary",
+    "Dictionnaire",
+    "Diccionario"
+  ],
+  "ui-exclusions": [
+    "Esclusioni",
+    "Exclusions",
+    "Exclusions",
+    "Exclusiones"
+  ],
+  "ui-appearance": [
+    "Aspetto",
+    "Appearance",
+    "Apparence",
+    "Apariencia"
+  ],
+  "ui-sync": [
+    "Sincronizzazione",
+    "Sync",
+    "Synchronisation",
+    "Sincronización"
+  ],
+  "ui-choose-how-autocorrect-helps-while-you-type": [
+    "Regola come Autocorrect interviene mentre scrivi.",
+    "Choose how Autocorrect helps while you type.",
+    "Choisissez comment l’application vous aide à écrire.",
+    "Elige cómo te ayuda la aplicación al escribir."
+  ],
+  "ui-engine": [
+    "Motore",
+    "Engine",
+    "Moteur",
+    "Motor"
+  ],
+  "ui-language": [
+    "Lingua",
+    "Language",
+    "Langue",
+    "Idioma"
+  ],
+  "ui-dictionary-coverage": [
+    "Dizionari indicizzati",
+    "Dictionary coverage",
+    "Couverture des dictionnaires",
+    "Cobertura de los diccionarios"
+  ],
+  "ui-writing-preview": [
+    "Prova di scrittura",
+    "Writing preview",
+    "Aperçu de saisie",
+    "Vista previa de escritura"
+  ],
+  "ui-type-the-start-of-a-word-and-press-tab-to-complete-it": [
+    "Scrivi un prefisso e premi Tab per completarlo.",
+    "Type the start of a word and press Tab to complete it.",
+    "Saisissez le début d’un mot et appuyez sur Tab pour le compléter.",
+    "Escribe el inicio de una palabra y pulsa Tab para completarla."
+  ],
+  "ui-sample-text": [
+    "Testo di prova",
+    "Sample text",
+    "Texte d’exemple",
+    "Texto de ejemplo"
+  ],
+  "ui-prediction-popup-preview": [
+    "Anteprima pillola predizione",
+    "Prediction popup preview",
+    "Aperçu des suggestions",
+    "Vista previa de sugerencias"
+  ],
+  "ui-try-a-word-prefix-or-play-the-correction-preview": [
+    "Prova «Ti mando i docu» o «Dimmi perche».",
+    "Try a word prefix or play the correction preview.",
+    "Essayez « Please confir » ou lancez l’aperçu de correction.",
+    "Prueba «Please confir» o reproduce la vista previa de la corrección."
+  ],
+  "ui-preview-mode": [
+    "Mostra nell’anteprima",
+    "Preview mode",
+    "Mode d’aperçu",
+    "Modo de vista previa"
+  ],
+  "ui-inline-completion": [
+    "Completamento",
+    "Inline completion",
+    "Complétion intégrée",
+    "Completado en línea"
+  ],
+  "ui-suggestions": [
+    "Suggerimenti",
+    "Suggestions",
+    "Suggestions",
+    "Sugerencias"
+  ],
+  "ui-inline-correction": [
+    "Correzione in linea",
+    "Inline correction",
+    "Correction intégrée",
+    "Corrección en línea"
+  ],
+  "ui-local-learning": [
+    "Apprendimento locale",
+    "Local learning",
+    "Apprentissage local",
+    "Aprendizaje local"
+  ],
+  "ui-saves-weights-for-individual-accepted-or-rejected-words": [
+    "Memorizza solo i pesi delle singole parole confermate o annullate.",
+    "Saves weights for individual accepted or rejected words.",
+    "Enregistre les scores des mots acceptés ou rejetés.",
+    "Guarda las puntuaciones de las palabras aceptadas o rechazadas."
+  ],
+  "ui-reset-weights": [
+    "Azzera pesi",
+    "Reset weights",
+    "Réinitialiser les scores",
+    "Restablecer puntuaciones"
+  ],
+  "ui-while-you-type": [
+    "Intervento mentre scrivi",
+    "While you type",
+    "Pendant la saisie",
+    "Mientras escribes"
+  ],
+  "ui-automatic-correction": [
+    "Correzione automatica",
+    "Automatic correction",
+    "Correction automatique",
+    "Corrección automática"
+  ],
+  "ui-press-backspace-right-after-a-correction-to-restore-the-origin": [
+    "Premi Backspace subito dopo una sostituzione per ripristinare la parola.",
+    "Press Backspace right after a correction to restore the original.",
+    "Appuyez sur Retour arrière juste après une correction pour rétablir l’original.",
+    "Pulsa Retroceso justo después de una corrección para recuperar el original."
+  ],
+  "ui-writing-language": [
+    "Lingua di lavoro",
+    "Writing language",
+    "Langue de saisie",
+    "Idioma de escritura"
+  ],
+  "ui-automatic-mode-protects-valid-italian-and-english-words": [
+    "In modalità automatica protegge parole valide sia italiane che inglesi.",
+    "Bilingual mode protects valid Italian and English words.",
+    "Le mode bilingue protège les mots valides en italien et en anglais.",
+    "El modo bilingüe protege las palabras válidas en italiano e inglés."
+  ],
+  "ui-writing-language-2": [
+    "Lingua di scrittura",
+    "Writing language",
+    "Langue de saisie",
+    "Idioma de escritura"
+  ],
+  "ui-italian-and-english": [
+    "Italiano e inglese",
+    "Italian and English",
+    "Italien et anglais",
+    "Italiano e inglés"
+  ],
+  "ui-italian-only": [
+    "Solo Italiano",
+    "Italian only",
+    "Italien uniquement",
+    "Solo italiano"
+  ],
+  "ui-english-only": [
+    "Solo Inglese",
+    "English only",
+    "Anglais uniquement",
+    "Solo inglés"
+  ],
+  "ui-start-with-windows": [
+    "Avvio con Windows",
+    "Start with Windows",
+    "Démarrer avec Windows",
+    "Iniciar con Windows"
+  ],
+  "ui-open-the-app-in-the-notification-area-when-you-sign-in": [
+    "Avvia l'app nella tray all'accesso dell'utente.",
+    "Open the app in the notification area when you sign in.",
+    "Ouvre l’application dans la zone de notification à la connexion.",
+    "Abre la aplicación en el área de notificación al iniciar sesión."
+  ],
+  "ui-spacing": [
+    "Spaziatura",
+    "Spacing",
+    "Espacement",
+    "Espaciado"
+  ],
+  "ui-add-a-space-after-punctuation-hello-how-hello-how": [
+    "Spazio mancante dopo punteggiatura (ciao,come → ciao, come)",
+    "Add a space after punctuation (hello,how → hello, how)",
+    "Ajouter une espace après la ponctuation (hello,how → hello, how)",
+    "Añadir un espacio tras la puntuación (hello,how → hello, how)"
+  ],
+  "ui-replace-consecutive-spaces-with-a-single-space": [
+    "Doppio spazio consecutivo (ciao  come → ciao come)",
+    "Replace consecutive spaces with a single space",
+    "Remplacer les espaces consécutives par une seule",
+    "Sustituir los espacios consecutivos por uno"
+  ],
+  "ui-remove-space-before-punctuation-hello-hello": [
+    "Spazio prima di punteggiatura (ciao , → ciao,)",
+    "Remove space before punctuation (hello , → hello,)",
+    "Supprimer l’espace avant la ponctuation (hello , → hello,)",
+    "Eliminar el espacio antes de la puntuación (hello , → hello,)"
+  ],
+  "ui-remove-spaces-after-an-italian-elision": [
+    "Spazio dopo apostrofo eliso (l' amico → l'amico)",
+    "Remove spaces after an Italian elision",
+    "Supprimer les espaces après une élision en italien",
+    "Eliminar los espacios después de una elisión italiana"
+  ],
+  "ui-split-joined-words-when-the-correction-is-clear": [
+    "Dividi parole attaccate evidenti (solo alta confidenza)",
+    "Split joined words when the correction is clear",
+    "Séparer les mots collés si la correction est claire",
+    "Separar palabras unidas cuando la corrección sea clara"
+  ],
+  "ui-typing-safeguards": [
+    "Garanzie attive",
+    "Typing safeguards",
+    "Protections de saisie",
+    "Protecciones de escritura"
+  ],
+  "ui-press-backspace-immediately-after-a-correction-to-undo-it": [
+    "• Annullamento immediato con un solo Backspace dopo ogni correzione.",
+    "• Press Backspace immediately after a correction to undo it.",
+    "• Retour arrière annule la dernière correction.",
+    "• Retroceso deshace la última corrección."
+  ],
+  "ui-live-correction-leaves-the-clipboard-untouched-and-stores-no-t": [
+    "• Clipboard mai modificata e nessuna cronologia dei testi salvata.",
+    "• Live correction leaves the clipboard untouched and stores no text history.",
+    "• La correction ne touche pas au presse-papiers et ne conserve aucun historique de texte.",
+    "• La corrección no usa el portapapeles ni guarda un historial de texto."
+  ],
+  "ui-skips-urls-email-addresses-file-paths-camelcase-and-password-f": [
+    "• URL, email, percorsi file, camelCase e campi password ignorati.",
+    "• Skips URLs, email addresses, file paths, camelCase and password fields.",
+    "• Ignore les URL, adresses e-mail, chemins, mots en camelCase et champs de mot de passe.",
+    "• Omite URL, correos, rutas, palabras en camelCase y campos de contraseña."
+  ],
+  "ui-complete-words-as-you-type": [
+    "Completa mentre scrivi",
+    "Complete words as you type",
+    "Compléter les mots pendant la saisie",
+    "Completar palabras mientras escribes"
+  ],
+  "ui-in-compatible-fields-the-suggestion-appears-directly-in-the-te": [
+    "Se il campo lo consente, il suggerimento continua sulla stessa riga.",
+    "In compatible fields, the suggestion appears directly in the text.",
+    "Dans les champs compatibles, la suggestion apparaît directement dans le texte.",
+    "En los campos compatibles, la sugerencia aparece en el propio texto."
+  ],
+  "ui-please-send-the-docu": [
+    "Ti mando i docu",
+    "Please confir",
+    "Please confir",
+    "Please confir"
+  ],
+  "ui-ment": [
+    "menti",
+    "ment",
+    "ment",
+    "ment"
+  ],
+  "ui-word-prediction": [
+    "Predizione parole",
+    "Word prediction",
+    "Prédiction de mots",
+    "Predicción de palabras"
+  ],
+  "ui-shows-completions-while-you-type-you-choose-whether-to-accept": [
+    "Mostra completamenti discreti mentre digiti senza mai sostituire da sola.",
+    "Shows completions while you type. You choose whether to accept them.",
+    "Affiche les complétions pendant la saisie. Vous décidez de les accepter.",
+    "Muestra opciones mientras escribes. Tú decides si las aceptas."
+  ],
+  "ui-accept-shortcut": [
+    "Tasto accettazione",
+    "Accept shortcut",
+    "Raccourci d’acceptation",
+    "Atajo para aceptar"
+  ],
+  "ui-the-shortcut-applies-while-a-suggestion-is-visible": [
+    "Viene intercettato solo quando un suggerimento è visibile.",
+    "The shortcut applies while a suggestion is visible.",
+    "Le raccourci s’applique quand une suggestion est visible.",
+    "El atajo se aplica cuando hay una sugerencia visible."
+  ],
+  "ui-number-of-suggestions": [
+    "Numero suggerimenti",
+    "Number of suggestions",
+    "Nombre de suggestions",
+    "Número de sugerencias"
+  ],
+  "ui-maximum-number-of-completions-in-the-popup-1-3": [
+    "Massimo numero di completamenti mostrati nell'overlay (1-3).",
+    "Maximum number of completions in the popup (1–3).",
+    "Nombre maximal de suggestions dans la fenêtre (1–3).",
+    "Número máximo de sugerencias en la ventana (1–3)."
+  ],
+  "ui-rewrite-selected-text": [
+    "Riscrivi una selezione",
+    "Rewrite selected text",
+    "Reformuler le texte sélectionné",
+    "Reescribir el texto seleccionado"
+  ],
+  "ui-review-the-suggestion-before-replacing-the-original": [
+    "Rileggi la proposta prima di scegliere se sostituire l’originale.",
+    "Review the suggestion before replacing the original.",
+    "Vérifiez la suggestion avant de remplacer l’original.",
+    "Revisa la sugerencia antes de sustituir el original."
+  ],
+  "ui-local-ollama-status-unchecked": [
+    "Ollama locale · Stato non verificato",
+    "Local Ollama · Status unchecked",
+    "Ollama local · État non vérifié",
+    "Ollama local · Estado sin comprobar"
+  ],
+  "ui-local-ai-rewriting": [
+    "Riscrittura con IA locale",
+    "Local AI rewriting",
+    "Reformulation par IA locale",
+    "Reescritura con IA local"
+  ],
+  "ui-runs-on-selected-text-when-you-use-the-shortcut": [
+    "Attivata solo su testo selezionato tramite scorciatoia esplicita.",
+    "Runs on selected text when you use the shortcut.",
+    "Traite le texte sélectionné quand vous utilisez le raccourci.",
+    "Procesa el texto seleccionado al usar el atajo."
+  ],
+  "ui-global-shortcut": [
+    "Scorciatoia globale",
+    "Global shortcut",
+    "Raccourci global",
+    "Atajo global"
+  ],
+  "ui-opens-a-preview-so-you-can-apply-or-discard-the-rewrite": [
+    "Apre la finestra Prima / Dopo per confermare o annullare.",
+    "Opens a preview so you can apply or discard the rewrite.",
+    "Ouvre un aperçu pour appliquer ou rejeter la reformulation.",
+    "Abre una vista previa para aplicar o descartar la reescritura."
+  ],
+  "ui-ollama-endpoint": [
+    "Endpoint Ollama locale",
+    "Ollama endpoint",
+    "Adresse d’Ollama",
+    "Dirección de Ollama"
+  ],
+  "ui-accepts-loopback-addresses-such-as-127-0-0-1-or-localhost": [
+    "Accetta esclusivamente indirizzi loopback locali (127.0.0.1 o localhost).",
+    "Accepts loopback addresses such as 127.0.0.1 or localhost.",
+    "Accepte les adresses de bouclage, par exemple 127.0.0.1 ou localhost.",
+    "Admite direcciones de bucle local como 127.0.0.1 o localhost."
+  ],
+  "ui-local-model": [
+    "Modello locale",
+    "Local model",
+    "Modèle local",
+    "Modelo local"
+  ],
+  "ui-enter-the-name-of-a-model-already-installed-in-ollama": [
+    "Modello già installato su Ollama (nessun download automatico).",
+    "Enter the name of a model already installed in Ollama.",
+    "Saisissez le nom d’un modèle déjà installé dans Ollama.",
+    "Introduce el nombre de un modelo ya instalado en Ollama."
+  ],
+  "ui-default-rewrite-mode": [
+    "Modalità predefinita",
+    "Default rewrite mode",
+    "Mode de reformulation par défaut",
+    "Modo de reescritura predeterminado"
+  ],
+  "ui-initial-mode-in-the-rewrite-window": [
+    "Stile iniziale selezionato nella finestra Riscrittura locale.",
+    "Initial mode in the rewrite window.",
+    "Mode initial de la fenêtre de reformulation.",
+    "Modo inicial de la ventana de reescritura."
+  ],
+  "ui-fix-grammar": [
+    "Correggi grammatica",
+    "Fix grammar",
+    "Corriger la grammaire",
+    "Corregir la gramática"
+  ],
+  "ui-make-clearer": [
+    "Rendi più chiaro",
+    "Make clearer",
+    "Clarifier",
+    "Aclarar"
+  ],
+  "ui-make-more-formal": [
+    "Rendi più formale",
+    "Make more formal",
+    "Rendre plus formel",
+    "Usar un tono más formal"
+  ],
+  "ui-make-more-casual": [
+    "Rendi più informale",
+    "Make more casual",
+    "Rendre plus familier",
+    "Usar un tono más informal"
+  ],
+  "ui-search-protected-words-or-replacements": [
+    "Cerca nelle parole protette o sostituzioni...",
+    "Search protected words or replacements…",
+    "Rechercher des mots protégés ou des remplacements…",
+    "Buscar palabras protegidas o sustituciones…"
+  ],
+  "ui-protected-words": [
+    "Parole protette (mai correggere)",
+    "Protected words",
+    "Mots protégés",
+    "Palabras protegidas"
+  ],
+  "ui-new-protected-word": [
+    "Nuova parola protetta...",
+    "New protected word…",
+    "Nouveau mot protégé…",
+    "Nueva palabra protegida…"
+  ],
+  "ui-remove": [
+    "Rimuovi",
+    "Remove",
+    "Supprimer",
+    "Quitar"
+  ],
+  "ui-custom-replacements": [
+    "Sostituzioni personalizzate",
+    "Custom replacements",
+    "Remplacements personnalisés",
+    "Sustituciones personalizadas"
+  ],
+  "ui-no-replacements-to-show": [
+    "Nessuna sostituzione da mostrare.",
+    "No replacements to show.",
+    "Aucun remplacement à afficher.",
+    "No hay sustituciones para mostrar."
+  ],
+  "ui-from-e-g-brb": [
+    "Da (es. xke)",
+    "From (e.g. brb)",
+    "De (par ex. brb)",
+    "De (p. ej., brb)"
+  ],
+  "ui-to-e-g-be-right-back": [
+    "A (es. perché)",
+    "To (e.g. be right back)",
+    "Vers (par ex. be right back)",
+    "A (p. ej., be right back)"
+  ],
+  "ui-terminals": [
+    "Terminali",
+    "Terminals",
+    "Terminaux",
+    "Terminales"
+  ],
+  "ui-code-editors-and-ides": [
+    "Editor di codice / IDE",
+    "Code editors and IDEs",
+    "Éditeurs de code et IDE",
+    "Editores de código e IDE"
+  ],
+  "ui-full-screen-apps-and-games": [
+    "App / giochi fullscreen",
+    "Full-screen apps and games",
+    "Applications et jeux en plein écran",
+    "Aplicaciones y juegos a pantalla completa"
+  ],
+  "ui-borderless-full-screen-windows": [
+    "Finestre a schermo intero borderless",
+    "Borderless full-screen windows",
+    "Fenêtres plein écran sans bordure",
+    "Ventanas sin bordes a pantalla completa"
+  ],
+  "ui-app-profiles": [
+    "Profili app",
+    "App profiles",
+    "Profils d’application",
+    "Perfiles de aplicaciones"
+  ],
+  "ui-animations": [
+    "Animazioni",
+    "Animations",
+    "Animations",
+    "Animaciones"
+  ],
+  "ui-rewriting": [
+    "Riscrittura",
+    "Rewriting",
+    "Reformulation",
+    "Reescritura"
+  ],
+  "ui-excluded-processes": [
+    "Processi esclusi personalizzati",
+    "Excluded processes",
+    "Processus exclus",
+    "Procesos excluidos"
+  ],
+  "ui-filter-processes": [
+    "Filtra processi...",
+    "Filter processes…",
+    "Filtrer les processus…",
+    "Filtrar procesos…"
+  ],
+  "ui-process-name-e-g-obs64": [
+    "Nome processo (es. obs64)",
+    "Process name (e.g. obs64)",
+    "Nom du processus (par ex. obs64)",
+    "Nombre del proceso (p. ej., obs64)"
+  ],
+  "ui-add": [
+    "Aggiungi",
+    "Add",
+    "Ajouter",
+    "Añadir"
+  ],
+  "ui-subtle-animations": [
+    "Animazioni discrete",
+    "Subtle animations",
+    "Animations discrètes",
+    "Animaciones sutiles"
+  ],
+  "ui-short-transitions-that-follow-windows-animation-preferences": [
+    "Transizioni brevi su overlay e riscrittura; rispetta anche le impostazioni di Windows.",
+    "Short transitions that follow Windows animation preferences.",
+    "Transitions courtes qui suivent les préférences Windows.",
+    "Transiciones breves que respetan las preferencias de Windows."
+  ],
+  "ui-prediction-layout-density": [
+    "Densità overlay predizione",
+    "Prediction layout density",
+    "Espacement des suggestions",
+    "Espaciado de las sugerencias"
+  ],
+  "ui-adjust-the-spacing-in-the-prediction-popup": [
+    "Controlla compattezza e spaziatura della pill vicino al cursore.",
+    "Adjust the spacing in the prediction popup.",
+    "Ajustez l’espacement dans la fenêtre de suggestions.",
+    "Ajusta el espaciado en la ventana de sugerencias."
+  ],
+  "ui-comfortable": [
+    "Normale",
+    "Comfortable",
+    "Confortable",
+    "Cómodo"
+  ],
+  "ui-compact": [
+    "Compatta",
+    "Compact",
+    "Compact",
+    "Compacto"
+  ],
+  "ui-typing-previews": [
+    "Anteprima durante la scrittura",
+    "Typing previews",
+    "Aperçus de saisie",
+    "Vistas previas de escritura"
+  ],
+  "ui-prediction-popup": [
+    "Pillola di predizione",
+    "Prediction popup",
+    "Fenêtre de suggestions",
+    "Ventana de sugerencias"
+  ],
+  "ui-prediction-popup-preview-2": [
+    "Anteprima pillola di predizione",
+    "Prediction popup preview",
+    "Aperçu des suggestions",
+    "Vista previa de sugerencias"
+  ],
+  "ui-inline-correction-preview": [
+    "Dimmi perché, anteprima della correzione in linea",
+    "Inline correction preview",
+    "Aperçu de la correction intégrée",
+    "Vista previa de la corrección en línea"
+  ],
+  "ui-play": [
+    "Riproduci",
+    "Play",
+    "Lire",
+    "Reproducir"
+  ],
+  "ui-optional-encrypted-sync": [
+    "Sincronizzazione cifrata opzionale",
+    "Optional encrypted sync",
+    "Synchronisation chiffrée facultative",
+    "Sincronización cifrada opcional"
+  ],
+  "ui-syncs-exclusions-and-preferences-dictionary-learned-words-and": [
+    "Sincronizza esclusioni e preferenze. Dizionario, parole apprese e sostituzioni rimangono su questo PC.",
+    "Syncs exclusions and preferences. Dictionary, learned words and replacements stay on this PC.",
+    "Synchronise les exclusions et les préférences. Le dictionnaire, les mots appris et les remplacements restent sur ce PC.",
+    "Sincroniza exclusiones y preferencias. El diccionario, las palabras aprendidas y las sustituciones quedan en este PC."
+  ],
+  "ui-destination-folder": [
+    "Cartella di destinazione",
+    "Destination folder",
+    "Dossier de destination",
+    "Carpeta de destino"
+  ],
+  "ui-choose-a-local-folder": [
+    "Cartella locale già sincronizzata (es. OneDrive o repo privato)...",
+    "Choose a local folder…",
+    "Choisir un dossier local…",
+    "Elegir una carpeta local…"
+  ],
+  "ui-browse": [
+    "Sfoglia...",
+    "Browse…",
+    "Parcourir…",
+    "Examinar…"
+  ],
+  "ui-encryption-passphrase-aes-256-gcm": [
+    "Passphrase cifratura (AES-256-GCM)",
+    "Encryption passphrase (AES-256-GCM)",
+    "Phrase secrète de chiffrement (AES-256-GCM)",
+    "Frase de cifrado (AES-256-GCM)"
+  ],
+  "ui-the-passphrase-is-kept-out-of-the-saved-settings-and-the-sync": [
+    "Mai salvata su disco né inclusa nel file cifrato.",
+    "The passphrase is kept out of the saved settings and the sync file.",
+    "La phrase secrète n’est enregistrée ni dans les paramètres ni dans le fichier de synchronisation.",
+    "La frase de cifrado no se guarda en los ajustes ni en el archivo de sincronización."
+  ],
+  "ui-sync-off-last-sync-never": [
+    "Sincronizzazione disattivata · Ultima sync: mai eseguita",
+    "Sync off · Last sync: never",
+    "Synchronisation désactivée · Jamais synchronisé",
+    "Sincronización desactivada · Nunca sincronizado"
+  ],
+  "ui-sync-now": [
+    "Sincronizza ora",
+    "Sync now",
+    "Synchroniser maintenant",
+    "Sincronizar ahora"
+  ],
+  "ui-export-file": [
+    "Esporta file...",
+    "Export file…",
+    "Exporter le fichier…",
+    "Exportar archivo…"
+  ],
+  "ui-import-file": [
+    "Importa file...",
+    "Import file…",
+    "Importer le fichier…",
+    "Importar archivo…"
+  ],
+  "ui-undo-import": [
+    "Annulla import",
+    "Undo import",
+    "Annuler l’importation",
+    "Deshacer importación"
+  ],
+  "ui-turn-off-sync": [
+    "Disattiva sync",
+    "Turn off sync",
+    "Désactiver la synchronisation",
+    "Desactivar sincronización"
+  ],
+  "ui-cancel": [
+    "Annulla",
+    "Cancel",
+    "Annuler",
+    "Cancelar"
+  ],
+  "ui-save-and-close": [
+    "Salva e chiudi",
+    "Save and close",
+    "Enregistrer et fermer",
+    "Guardar y cerrar"
+  ],
+  "ui-local-rewriting": [
+    "Riscrittura locale",
+    "Local rewriting",
+    "Reformulation locale",
+    "Reescritura local"
+  ],
+  "ui-working": [
+    "Elaborazione...",
+    "Working…",
+    "Traitement…",
+    "Procesando…"
+  ],
+  "ui-grammar": [
+    "Grammatica",
+    "Grammar",
+    "Grammaire",
+    "Gramática"
+  ],
+  "ui-clearer": [
+    "Chiaro",
+    "Clearer",
+    "Clarté",
+    "Claridad"
+  ],
+  "ui-formal": [
+    "Formale",
+    "Formal",
+    "Formel",
+    "Formal"
+  ],
+  "ui-casual": [
+    "Informale",
+    "Casual",
+    "Familier",
+    "Informal"
+  ],
+  "ui-original": [
+    "Originale",
+    "Original",
+    "Original",
+    "Original"
+  ],
+  "ui-0-words": [
+    "0 parole",
+    "0 words",
+    "0 mot",
+    "0 palabras"
+  ],
+  "ui-suggestion": [
+    "Proposta",
+    "Suggestion",
+    "Suggestion",
+    "Sugerencia"
+  ],
+  "ui-local-ollama": [
+    "Ollama locale",
+    "Local Ollama",
+    "Ollama local",
+    "Ollama local"
+  ],
+  "ui-regenerate": [
+    "Rigenera",
+    "Regenerate",
+    "Régénérer",
+    "Volver a generar"
+  ],
+  "ui-cancel-esc": [
+    "Annulla (Esc)",
+    "Cancel (Esc)",
+    "Annuler (Échap)",
+    "Cancelar (Esc)"
+  ],
+  "ui-replace": [
+    "Sostituisci",
+    "Replace",
+    "Remplacer",
+    "Sustituir"
+  ],
+  "ui-autocorrect-locale-menu": [
+    "Menu Autocorrect Locale",
+    "Local Autocorrect menu",
+    "Menu Local Autocorrect",
+    "Menú de Local Autocorrect"
+  ],
+  "ui-interface-language": [
+    "Lingua dell’interfaccia",
+    "Interface language",
+    "Langue de l’interface",
+    "Idioma de la interfaz"
+  ],
+  "ui-follow-windows-or-choose-the-language-used-in-menus": [
+    "Usa la lingua di Windows oppure scegli la lingua dei menu.",
+    "Follow Windows or choose the language used in menus.",
+    "Suivez la langue de Windows ou choisissez celle des menus.",
+    "Sigue el idioma de Windows o elige el de los menús."
+  ],
+  "ui-system-default": [
+    "Lingua di Windows",
+    "System default",
+    "Langue de Windows",
+    "Idioma de Windows"
+  ],
+  "ui-open-settings": [
+    "Apri impostazioni",
+    "Open settings",
+    "Ouvrir les paramètres",
+    "Abrir ajustes"
+  ],
+  "ui-pause": [
+    "Metti in pausa",
+    "Pause",
+    "Mettre en pause",
+    "Pausar"
+  ],
+  "ui-resume-now": [
+    "Riprendi ora",
+    "Resume now",
+    "Reprendre maintenant",
+    "Reanudar ahora"
+  ],
+  "ui-15-minutes": [
+    "15 minuti",
+    "15 minutes",
+    "15 minutes",
+    "15 minutos"
+  ],
+  "ui-1-hour": [
+    "1 ora",
+    "1 hour",
+    "1 heure",
+    "1 hora"
+  ],
+  "ui-until-restart": [
+    "Fino al riavvio",
+    "Until restart",
+    "Jusqu’au redémarrage",
+    "Hasta reiniciar"
+  ],
+  "ui-italian": [
+    "Italiano",
+    "Italian",
+    "Italien",
+    "Italiano"
+  ],
+  "ui-english": [
+    "Inglese",
+    "English",
+    "Anglais",
+    "Inglés"
+  ],
+  "ui-italian-only-2": [
+    "Solo italiano",
+    "Italian only",
+    "Italien uniquement",
+    "Solo italiano"
+  ],
+  "ui-english-only-2": [
+    "Solo inglese",
+    "English only",
+    "Anglais uniquement",
+    "Solo inglés"
+  ],
+  "ui-on": [
+    "Attiva",
+    "On",
+    "Activée",
+    "Activada"
+  ],
+  "ui-rewrite-selection": [
+    "Riscrivi selezione",
+    "Rewrite selection",
+    "Reformuler la sélection",
+    "Reescribir la selección"
+  ],
+  "ui-exclude-current-app": [
+    "Escludi app corrente",
+    "Exclude current app",
+    "Exclure l’application active",
+    "Excluir la aplicación activa"
+  ],
+  "ui-exit": [
+    "Esci",
+    "Exit",
+    "Quitter",
+    "Salir"
+  ],
+  "ui-back": [
+    "Indietro",
+    "Back",
+    "Retour",
+    "Volver"
+  ],
+  "ui-running-locally": [
+    "Attivo in locale",
+    "Running locally",
+    "Actif en local",
+    "Activo en local"
+  ],
+  "ui-paused": [
+    "In pausa",
+    "Paused",
+    "En pause",
+    "En pausa"
+  ],
+  "ui-runs-on-this-pc": [
+    "Elabora su questo PC",
+    "Runs on this PC",
+    "S’exécute sur ce PC",
+    "Se ejecuta en este PC"
+  ],
+  "ui-press-tab-to-accept-the-completion": [
+    "Tab accetta il completamento.",
+    "Press Tab to accept the completion.",
+    "Appuyez sur Tab pour accepter la complétion.",
+    "Pulsa Tab para aceptar el completado."
+  ],
+  "ui-the-animation-changes-only-the-corrected-letters": [
+    "La correzione cambia solo la lettera finale.",
+    "The animation changes only the corrected letters.",
+    "L’animation modifie uniquement les lettres corrigées.",
+    "La animación cambia solo las letras corregidas."
+  ],
+  "ui-local-ollama-is-unavailable": [
+    "Ollama locale non raggiungibile.",
+    "Local Ollama is unavailable.",
+    "Ollama local est indisponible.",
+    "Ollama local no está disponible."
+  ],
+  "ui-reset-on-save": [
+    "Azzera al salvataggio",
+    "Reset on save",
+    "Réinitialiser à l’enregistrement",
+    "Restablecer al guardar"
+  ],
+  "ui-choose-how-to-display-and-accept-suggestions": [
+    "Scegli come ricevere e accettare i suggerimenti.",
+    "Choose how to display and accept suggestions.",
+    "Choisissez comment afficher et accepter les suggestions.",
+    "Elige cómo mostrar y aceptar las sugerencias."
+  ],
+  "ui-compare-and-rewrite-a-text-selection-with-ollama": [
+    "Confronta e riscrivi una selezione con Ollama.",
+    "Compare and rewrite a text selection with Ollama.",
+    "Comparez et reformulez le texte sélectionné avec Ollama.",
+    "Compara y reescribe con Ollama el texto seleccionado."
+  ],
+  "ui-manage-your-protected-words-and-custom-replacements": [
+    "Gestisci le tue parole e le sostituzioni personali.",
+    "Manage your protected words and custom replacements.",
+    "Gérez les mots protégés et les remplacements personnalisés.",
+    "Gestiona las palabras protegidas y las sustituciones personalizadas."
+  ],
+  "ui-choose-which-apps-autocorrect-can-correct": [
+    "Scegli in quali app interviene Autocorrect.",
+    "Choose which apps Autocorrect can correct.",
+    "Choisissez les applications où la correction est autorisée.",
+    "Elige las aplicaciones en las que se permite la corrección."
+  ],
+  "ui-customize-suggestions-and-motion": [
+    "Personalizza l’aspetto dei suggerimenti e il movimento.",
+    "Customize suggestions and motion.",
+    "Personnalisez les suggestions et les animations.",
+    "Personaliza las sugerencias y las animaciones."
+  ],
+  "ui-transfer-preferences-and-exclusions-to-a-folder-you-choose": [
+    "Trasferisci dizionario e preferenze in una cartella scelta da te.",
+    "Transfer preferences and exclusions to a folder you choose.",
+    "Transférez vos préférences et exclusions vers un dossier de votre choix.",
+    "Transfiere preferencias y exclusiones a la carpeta que elijas."
+  ],
+  "ui-unavailable": [
+    "Non disponibile",
+    "Unavailable",
+    "Indisponible",
+    "No disponible"
+  ],
+  "ui-ready-it": [
+    "Pronto (IT)",
+    "Ready (IT)",
+    "Prêt (IT)",
+    "Listo (IT)"
+  ],
+  "ui-select": [
+    "↑ ↓  Seleziona",
+    "↑ ↓  Select",
+    "↑ ↓  Sélectionner",
+    "↑ ↓  Seleccionar"
+  ],
+  "ui-suggestion-2": [
+    "Suggerimento",
+    "Suggestion",
+    "Suggestion",
+    "Sugerencia"
+  ],
+  "ui-app-excluded": [
+    "App esclusa",
+    "App excluded",
+    "Application exclue",
+    "Aplicación excluida"
+  ],
+  "ui-no-text-selected": [
+    "Nessun testo selezionato",
+    "No text selected",
+    "Aucun texte sélectionné",
+    "No hay texto seleccionado"
+  ],
+  "ui-select-text-then-use-the-rewrite-shortcut": [
+    "Seleziona prima una frase o un paragrafo, poi premi la scorciatoia di riscrittura.",
+    "Select text, then use the rewrite shortcut.",
+    "Sélectionnez du texte et utilisez le raccourci de reformulation.",
+    "Selecciona texto y usa el atajo de reescritura."
+  ],
+  "ui-english-mode": [
+    "Modalità Inglese",
+    "English mode",
+    "Mode anglais",
+    "Modo inglés"
+  ],
+  "ui-the-ollama-request-failed": [
+    "Richiesta Ollama non riuscita.",
+    "The Ollama request failed.",
+    "La requête Ollama a échoué.",
+    "La solicitud a Ollama ha fallado."
+  ],
+  "ui-word-count-label": [
+    "parole",
+    "words",
+    "mots",
+    "palabras"
+  ],
+  "ui-ready-status": [
+    "Pronto",
+    "Ready",
+    "Prêt",
+    "Listo"
+  ],
+  "ui-working-status": [
+    "Elaborazione",
+    "Working",
+    "Traitement",
+    "Procesando"
+  ],
+  "ui-french-only": [
+    "Solo francese",
+    "French only",
+    "Français uniquement",
+    "Solo francés"
+  ],
+  "ui-spanish-only": [
+    "Solo spagnolo",
+    "Spanish only",
+    "Espagnol uniquement",
+    "Solo español"
+  ]
+}

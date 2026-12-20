@@ -1,0 +1,76 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net11.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <UseWPF>true</UseWPF>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>AutocorrectLocal</AssemblyName>
+    <Version>0.1.0</Version>
+    <ApplicationIcon>Assets\Autocorrect.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Resource Include="Assets\Autocorrect.png"/>
+    <EmbeddedResource Include="Assets\Ui.en.json" LogicalName="Autocorrect.Ui.en.json" WithCulture="false"/>
+    <EmbeddedResource Include="Assets\Autocorrect.ico" LogicalName="Autocorrect.TrayActive.ico"/>
+    <EmbeddedResource Include="Assets\Autocorrect-Paused.ico" LogicalName="Autocorrect.TrayPaused.ico"/>
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Autocorrect.Core\Autocorrect.Core.csproj" />
+    <Content Include="..\..\dictionaries\hunspell\*.lex.gz">
+      <Link>dictionaries\hunspell\%(Filename)%(Extension)</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="..\..\dictionaries\hunspell\source\*.txt;..\..\dictionaries\hunspell\source\*.1st">
+      <Link>dictionaries\hunspell\source\%(Filename)%(Extension)</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="..\..\dictionaries\hunspell\NOTICE.md">
+      <Link>dictionaries\hunspell\NOTICE.md</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="..\..\dictionaries\NOTICE.md">
+      <Link>dictionaries\NOTICE.md</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="..\..\dictionaries\LICENSE_FrequencyWords.txt">
+      <Link>dictionaries\LICENSE_FrequencyWords.txt</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="..\..\dictionaries\fr_50k.txt;..\..\dictionaries\es_50k.txt">
+      <Link>dictionaries\%(Filename)%(Extension)</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="..\..\dictionaries\hunspell\source\fr\*.txt;..\..\dictionaries\hunspell\source\es\*.txt;..\..\dictionaries\hunspell\source\es\LICENSE.md">
+      <Link>dictionaries\hunspell\source\%(Filename)%(Extension)</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="..\..\dictionaries\it_50k.txt">
+      <Link>dictionaries\it_50k.txt</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="..\..\dictionaries\en_50k.txt">
+      <Link>dictionaries\en_50k.txt</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="..\..\dictionaries\LICENSE_FrequencyWords.txt">
+      <Link>dictionaries\LICENSE_FrequencyWords.txt</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="..\..\dictionaries\NOTICE.md">
+      <Link>dictionaries\NOTICE.md</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="..\..\dictionaries\LICENSE_FrequencyWords.txt">
+      <Link>dictionaries\LICENSE_FrequencyWords.txt</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+</Project>
