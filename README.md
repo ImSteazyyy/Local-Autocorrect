@@ -4,7 +4,9 @@ Local Autocorrect (Autocorrect Locale in Italian) corrects typos and suggests wo
 
 [**Download for Windows x64**](https://github.com/ImSteazyyy/Local-Autocorrect/releases/download/v0.1.0/Local-Autocorrect-0.1.0-win-x64.zip) · [Release notes and SHA-256](https://github.com/ImSteazyyy/Local-Autocorrect/releases/tag/v0.1.0)
 
-![Local Autocorrect for Windows. The settings window shows a live typing preview beside the prediction popup.](docs/images/local-autocorrect.png)
+The public download is **v0.1.0**. The gallery previews the **v0.1.2 development build** using real Windows captures with sample text.
+
+![Local Autocorrect settings on Windows, showing local engine status, writing language and a typing preview.](docs/images/local-autocorrect-0.1.2.png)
 
 ## Get started
 
@@ -25,7 +27,9 @@ This is a portable public preview. The executable is unsigned. The SHA-256 file 
 | Personal dictionary | Protect names and specialist vocabulary or define replacements. A fresh profile starts with an empty personal dictionary. |
 | Pause and exclusions | Pause from the tray or exclude the active application. Protection covers detected password fields and supports exclusions for terminals, code editors, full-screen games, and IME input. |
 
-![Native inline completion, the prediction popup, and the Windows notification area menu.](docs/images/prediction-and-tray.png)
+![Inline completion, the suggestions popup and the menu in the Windows notification area.](docs/images/prediction-and-tray-0.1.2.png)
+
+The v0.1.2 preview uses **Alt + Up/Down** to browse suggestions.
 
 Inline completion and correction animation depend on how the target app exposes the caret. When positioning is uncertain, compatible fields can use the popup for prediction and skip inline animation. Windows can restrict replacements in apps running at a different privilege level.
 
@@ -33,9 +37,13 @@ Inline completion and correction animation depend on how the target app exposes 
 
 Run [Ollama](https://ollama.com/) locally with a model installed, select text, and press **Ctrl+Alt+R**. Review the revision in the side-by-side preview before replacing the selection. Correction and prediction work independently of Ollama.
 
-![Local rewriting compares the original English selection with a sample revision before replacement.](docs/images/local-rewriting.png)
+![Local rewriting shows the original English selection and an example revision side by side.](docs/images/local-rewriting-0.1.2.png)
 
-The promotional images use native controls and sample text. The rewriting example illustrates the review interface.
+## Appearance preview
+
+The v0.1.2 development build adds light and dark themes, two configurable accent colors, and controls for the glass finish and opacity.
+
+![Light and dark Appearance settings with controls for glass and two accent colors.](docs/images/appearance-0.1.2.png)
 
 ## Data and privacy
 
